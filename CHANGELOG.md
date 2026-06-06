@@ -2,7 +2,7 @@
 
 ## June 5, 2026
 
-Initial publication of the MetraTracker privacy policy for beta testing and App Store/TestFlight review.
+Initial publication of the ThirdRail privacy policy for beta testing and App Store/TestFlight review.
 
 This first version documents:
 

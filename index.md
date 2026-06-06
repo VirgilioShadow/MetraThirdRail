@@ -1,28 +1,28 @@
-# MetraTracker Privacy Policy
+# ThirdRail Privacy Policy
 
 **Effective date:** June 5, 2026  
 **Last updated:** June 5, 2026
 
-MetraTracker is a transit information app for Chicago-area rail service. This policy explains what information the app may collect, how it is used, and the choices available to users.
+ThirdRail is a transit information app for Chicago-area rail service. This policy explains what information the app may collect, how it is used, and the choices available to users.
 
 ## Information We Collect
 
 ### App Usage and Transit Data
 
-MetraTracker may request train, route, stop, service alert, schedule, and analytics data from its backend services in order to display live transit information.
+ThirdRail may request train, route, stop, service alert, schedule, and analytics data from its backend services in order to display live transit information.
 
 These requests may include basic technical information normally sent with web and mobile requests, such as IP address, device type, request time, and app version. This information is used for security, diagnostics, reliability, and service improvement.
 
 ### Location Data
 
-MetraTracker may use location data in two different ways:
+ThirdRail may use location data in two different ways:
 
 1. **Local app features:** The app may use your device location to help show where you are on the map or near transit service.
 2. **Optional shared GPS samples:** If you explicitly opt in, the app may share limited GPS observations to help improve train movement analysis, speed estimates, and service quality research.
 
 Shared GPS samples are intended to be accepted only when the device appears to be near a viable train route or train movement context. The app is designed not to intentionally collect unrelated personal travel history.
 
-You can use MetraTracker without opting in to shared GPS samples.
+You can use ThirdRail without opting in to shared GPS samples.
 
 ### Beta Testing Feedback
 
@@ -41,17 +41,17 @@ Information may be used to:
 
 ## What We Do Not Do
 
-MetraTracker does not sell personal information.
+ThirdRail does not sell personal information.
 
-MetraTracker does not use optional shared GPS samples for advertising.
+ThirdRail does not use optional shared GPS samples for advertising.
 
-MetraTracker does not intentionally collect precise location data unless the user enables a feature that requires it or opts in to shared GPS sampling.
+ThirdRail does not intentionally collect precise location data unless the user enables a feature that requires it or opts in to shared GPS sampling.
 
 ## Data Sharing
 
 Information may be processed by infrastructure and service providers used to operate the app, including hosting, database, logging, analytics, and app distribution providers.
 
-MetraTracker may also use public or third-party transit data sources, including transit schedule, route, alert, and real-time feed providers.
+ThirdRail may also use public or third-party transit data sources, including transit schedule, route, alert, and real-time feed providers.
 
 Information may be disclosed if required by law, to protect the service, or to investigate abuse or security issues.
 
@@ -71,11 +71,11 @@ You may stop using the app at any time.
 
 ## Children's Privacy
 
-MetraTracker is not directed to children under 13. The app does not knowingly collect personal information from children under 13.
+ThirdRail is not directed to children under 13. The app does not knowingly collect personal information from children under 13.
 
 ## Changes to This Policy
 
-This privacy policy may be updated as MetraTracker changes. When updates are made, the "Last updated" date will be changed.
+This privacy policy may be updated as ThirdRail changes. When updates are made, the "Last updated" date will be changed.
 
 ## Contact
 
